@@ -1,0 +1,39 @@
+#display {
+    border: 2px solid;
+    background-color: aliceblue;
+    text-align: left;
+    display: flex;
+    
+    flex-direction: column;
+    width: 90%;
+    padding-top: 2px;
+    padding-left: 4px;
+    border-radius: 10px;
+    font-size: 100%;
+
+
+    
+}
+
+@media only screen and (min-width: 1000px) {
+    #display{
+        padding: 2%;
+    }
+    
+}
+
+
+@media only screen and (min-width: 600px) {
+    #display{
+        padding: 1%;
+    }
+    
+}
+
+
+@media only screen and (max-width: 600px) {
+    #display{
+        padding: 1%;
+    }
+    
+}

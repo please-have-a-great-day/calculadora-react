@@ -1,0 +1,80 @@
+/* .buttons {
+    font-size: 40px;
+    border-radius:5px;
+    border: 2px black solid;
+    box-shadow: 5px 5px 5px black;
+    
+    
+
+} */
+.button-style{
+    font-size: 200%;
+    border-radius:5px;
+    border: 2px black solid;
+    box-shadow: 5px 5px 5px rgb(34, 34, 34);
+    background-color: rgb(216, 214, 105) ;
+    width: 20%; 
+    min-width: 40px;
+
+
+}
+
+@media only screen and (min-width: 1000px) {
+    .button-style
+    {
+
+        font-size: 300%;
+    
+    
+}}
+
+@media only screen and (min-width: 600px) {
+     .button-style
+    {
+
+        font-size: 200%;
+    
+    
+}}
+
+@media only screen and (max-width: 600px) {
+     .button-style
+    {
+
+        font-size: 100%;
+    
+    
+}}
+
+
+.button-style:active{
+    box-shadow: 2px 2px 2px black;
+    
+}
+
+.button-style:hover{
+    background-color: rgb(216, 205, 30);
+   
+}
+
+#button-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 50%;
+    
+   
+   
+}
+
+.rows {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    gap: 8px;
+    
+    
+  
+}
+
